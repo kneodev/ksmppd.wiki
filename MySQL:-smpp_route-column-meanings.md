@@ -1,0 +1,3 @@
+
+## smpp_route table
+
