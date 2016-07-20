@@ -7,3 +7,8 @@ Contributions welcome :)
 [Configuration Groups](https://github.com/kneodev/ksmppd/wiki/Configuration-groups)  
 [SMPP User Table (MySQL)](https://github.com/kneodev/ksmppd/wiki/MySQL:-smpp_user-column-meanings)  
 [SMPP Route Table (MySQL)](https://github.com/kneodev/ksmppd/wiki/MySQL:-smpp_route-column-meanings)  
+
+For HTTP based routing examples please see:
+
+[PHP Route Examples|(https://github.com/kneodev/ksmppd/blob/master/example-configurations/http-only/php-example/smpp-route.php)
+
