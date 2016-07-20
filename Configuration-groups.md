@@ -19,7 +19,7 @@ This is the main configuration group for the ksmppd system.
 | outbound-queue-threads | Number of threads to start to deal with outbound SMPP PDU's |
 | auth-method | 1 = Database, 2 = HTTP (requires 'auth-url'), Default: 1 |
 | auth-url | If auth-method = 2 then this URL is called to authorize users. See PHP examples for HTTP authentication |
-|----|----|
+
 
 ## group=smpp-routing
 
@@ -31,7 +31,7 @@ This group controls how the router behaves.
 | http-routing-url | If 2 is specified as routing-method, this URL is called to route messages. Please see PHP examples for how to route |
 | http-num-callers | How many outbound callers to use (default: 1), a thread is created for each caller |
 | http-max-outstanding-requests | In order to manage memory, outstanding requests (awaiting reply) are limited to this number, default: 512 |
-|----|----|
+
 
 ## group=http-server
 
@@ -42,7 +42,7 @@ This group is to manage the administration interface
 | port | Port for admin interface to listen on |
 | password | Password to authenticate requests |
 | interface | Interface to listen on (optional) |
-|----|----|
+
 
 ## group=bearerbox-connection
 
@@ -54,5 +54,6 @@ This configures the bearerbox connection(s). You can have multiple but be carefu
 | host | host of the bearerbox to connect to |
 | port | port of the bearerbox to connect to |
 | ssl | (boolean) whether to use SSL to connect |
-|----|----|
+
+
 
