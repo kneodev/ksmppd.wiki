@@ -8,7 +8,7 @@ Contributions welcome :)
 [SMPP User Table (MySQL)](https://github.com/kneodev/ksmppd/wiki/MySQL:-smpp_user-column-meanings)  
 [SMPP Route Table (MySQL)](https://github.com/kneodev/ksmppd/wiki/MySQL:-smpp_route-column-meanings)  
 
-For HTTP based authentication examples please see:
+For HTTP based authentication examples please see:   
 [PHP Auth Example](https://github.com/kneodev/ksmppd/blob/master/example-configurations/http-auth-database-routing/php-example/smpp-auth.php)
 
 For HTTP based routing examples please see:
