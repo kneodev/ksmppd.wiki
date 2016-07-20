@@ -10,5 +10,5 @@ Contributions welcome :)
 
 For HTTP based routing examples please see:
 
-[PHP Route Examples|(https://github.com/kneodev/ksmppd/blob/master/example-configurations/http-only/php-example/smpp-route.php)
+[PHP Route Examples](https://github.com/kneodev/ksmppd/blob/master/example-configurations/http-only/php-example/smpp-route.php)
 
