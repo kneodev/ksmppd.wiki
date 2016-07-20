@@ -13,6 +13,6 @@
 
 Example regular expressions:
 
-^(1800) - any number that starts with 1800
+^(1800) - any number that starts with 1800  
 ^(1800|1900)  - any number that starts with 1800 or 1900
 
