@@ -18,3 +18,4 @@ This document uses the default table names, if you are using alternatives please
 | simulate_temporary_failure_every | Simulate a temporary failure every x submit PDU's |
 | simulate_mo_every | Simulate a MO message (deliver_sm) every x submit PDU's  |
 | max_binds | Max number of binds to allow for this system-id (0 = unlimited) |
+| connect_allow_ip | Allowed IPs that ESME can connect from, same syntax as Kannel |
