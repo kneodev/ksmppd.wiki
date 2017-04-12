@@ -10,6 +10,7 @@
 | system_id | System-id this route belongs to (source for MT, target for MO)
 | smsc_id | Target SMSC ID for outbound routes |
 | source_regex | If the receive regex matches this regex is checked as well to ensure allowed sender. Leave blank/null for any sender |
+| priority | Order in which routing will execute, higher numbers execute first |
 
 
 Example regular expressions:
